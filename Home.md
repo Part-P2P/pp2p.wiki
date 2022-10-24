@@ -67,7 +67,6 @@ Normal URL:
 ```js
 pp2p.send('server', {type:'GET'});
 ```
-<br>
 Custom URL:
 ```js
 pp2p.send('server', {type:'GET', url:'https://example.com/myNewUrl'});
@@ -77,7 +76,6 @@ Normal URL:
 ```js
 pp2p.send('server', {type:'POST', headers:['Content-Type: application.json'], body:{ciao:1,ciei:2}});
 ```
-<br>
 Custom URL:
 ```js
 pp2p.send('server', {type:'POST', 'url':'https://example.com/otherUrl', headers:['Content-Type: application.json'], body:{ciao:1,ciei:2}});
